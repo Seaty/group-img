@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Local Photo Organizer</string>
+    <string name="details_title">File details</string>
+    <string name="back">Back</string>
+    <string name="refresh">Refresh</string>
+    <string name="permission_title">Allow media access</string>
+    <string name="permission_explanation">Give the app read access to see counts, folders, and file details for the photos and videos on this device.</string>
+    <string name="allow_access">Allow access</string>
+    <string name="settings">App settings</string>
+    <string name="scanning">Reading media library…</string>
+    <string name="scan_failed">Unable to read the media library</string>
+    <string name="scan_failed_message">Check the media permission or try again.</string>
+    <string name="retry">Try again</string>
+    <string name="limited_access">Limited access</string>
+    <string name="limited_explanation">The totals include only photos and videos Android has shared with this app.</string>
+    <string name="change_access">Change access</string>
+    <string name="library">Library overview</string>
+    <string name="empty_library">No photos or videos are visible to the app.</string>
+    <string name="folders">Folders</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="unavailable_folder">Folder unavailable</string>
+    <string name="storage_root">Storage root</string>
+    <string name="primary_storage">Primary storage</string>
+    <string name="unnamed">Unnamed file</string>
+    <string name="photo">Photo</string>
+    <string name="video">Video</string>
+    <string name="kind">Media type</string>
+    <string name="mime_type">MIME type</string>
+    <string name="size">Size</string>
+    <string name="folder">Folder</string>
+    <string name="volume">Storage volume</string>
+    <string name="dimensions">Dimensions</string>
+    <string name="pixel_dimensions">%1$d × %2$d px</string>
+    <string name="date_taken">Date taken</string>
+    <string name="date_modified">Date modified</string>
+    <string name="duration">Duration</string>
+    <string name="video_duration">%1$d:%2$02d:%3$02d</string>
+    <string name="totals_summary">%1$s · %2$s · %3$s</string>
+    <string name="media_summary">%1$s · %2$s</string>
+    <plurals name="media_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <plurals name="folder_count">
+        <item quantity="one">%d folder</item>
+        <item quantity="other">%d folders</item>
+    </plurals>
+    <plurals name="partial_size">
+        <item quantity="one">%1$s known, %2$d size unavailable</item>
+        <item quantity="other">%1$s known, %2$d sizes unavailable</item>
+    </plurals>
+</resources>
